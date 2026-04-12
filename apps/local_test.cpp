@@ -64,18 +64,30 @@ int main(int argc, char** argv) {
     file << "time,x,y,z,roll,pitch,yaw,"
          << "vx,vy,vz,ax,ay,az,wx,wy,wz,freq\n";
 
-    cv::VideoCapture cap(0);
-    if (!cap.isOpened()) {
-        std::cout << "Camera not opened\n";
+    // 🔥 MULTI-CAMERA SETUP
+    cv::VideoCapture cam1(0);  // Laptop webcam
+    cv::VideoCapture cam2("rtsp://admin:guSAUJ@192.168.2.5:8556", cv::CAP_FFMPEG);  // Mobile RTSP
+
+    if (!cam1.isOpened()) {
+        std::cout << "Laptop camera not opened\n";
         return -1;
     }
+
+    if (!cam2.isOpened()) {
+        std::cout << "RTSP camera not opened\n";
+        return -1;
+    }
+
+    // Reduce latency (optional)
+    cam2.set(cv::CAP_PROP_BUFFERSIZE, 1);
 
     ArucoDetector detector;
     PoseEstimator estimator;
 
     float markerLength = 0.05;
 
-    cv::namedWindow("6DOF Tracking");
+    cv::namedWindow("6DOF Tracking (Cam1)");
+    cv::namedWindow("Mobile Camera (Cam2)");
 
     // Motion variables
     cv::Vec3d prev_pos(0,0,0), prev_vel(0,0,0), prev_rpy(0,0,0);
@@ -88,10 +100,19 @@ int main(int argc, char** argv) {
 
     while (true) {
 
-        cv::Mat frame;
-        cap >> frame;
+        cv::Mat frame, frame2;
+
+        cam1 >> frame;     // main processing
+        cam2 >> frame2;    // secondary camera
+
         if (frame.empty()) break;
 
+// allow cam2 to fail without breaking
+        if (frame2.empty()) {
+            std::cout << "Warning: Cam2 frame empty\n";
+        }
+
+        // ===== PROCESS ONLY CAM1 (SAFE) =====
         std::vector<std::vector<cv::Point2f>> corners;
         std::vector<int> ids;
 
@@ -102,130 +123,126 @@ int main(int argc, char** argv) {
         estimator.estimate(corners, markerLength, rvecs, tvecs);
         estimator.drawAxes(frame, rvecs, tvecs);
 
-        if (!rvecs.empty() && !tvecs.empty()) {
+        // ONLY CHANGE THIS PART INSIDE LOOP
 
-            double x = tvecs[0][0];
-            double y = tvecs[0][1];
-            double z = tvecs[0][2];
+if (!rvecs.empty() && !tvecs.empty()) {
 
-            // Orientation
-            cv::Mat R;
-            cv::Rodrigues(rvecs[0], R);
-            cv::Vec3d euler = rotationMatrixToEulerAngles(R);
+    double x = tvecs[0][0];
+    double y = tvecs[0][1];
+    double z = tvecs[0][2];
 
-            double roll  = euler[0] * 180.0 / CV_PI;
-            double pitch = euler[1] * 180.0 / CV_PI;
-            double yaw   = euler[2] * 180.0 / CV_PI;
+    // Orientation
+    cv::Mat R;
+    cv::Rodrigues(rvecs[0], R);
+    cv::Vec3d euler = rotationMatrixToEulerAngles(R);
 
-            cv::Vec3d current_pos(x, y, z);
-            cv::Vec3d current_rpy(roll, pitch, yaw);
+    double roll  = euler[0] * 180.0 / CV_PI;
+    double pitch = euler[1] * 180.0 / CV_PI;
+    double yaw   = euler[2] * 180.0 / CV_PI;
 
-            auto now = std::chrono::system_clock::now();
-            double current_time = std::chrono::duration<double>(now.time_since_epoch()).count();
+    cv::Vec3d current_pos(x, y, z);
+    cv::Vec3d current_rpy(roll, pitch, yaw);
 
-            if (first_frame) {
-                prev_pos = current_pos;
-                prev_rpy = current_rpy;
-                prev_time = current_time;
-                first_frame = false;
-                continue;
+    auto now = std::chrono::system_clock::now();
+    double current_time = std::chrono::duration<double>(now.time_since_epoch()).count();
+
+    // ✅ FIXED LOGIC
+    if (first_frame) {
+        prev_pos = current_pos;
+        prev_rpy = current_rpy;
+        prev_time = current_time;
+        first_frame = false;
+
+        // 🔥 CRITICAL: skip this frame
+        continue;
+    }
+
+    double dt = current_time - prev_time;
+    if (dt <= 0) dt = 1e-6;
+
+    // Velocity
+    cv::Vec3d velocity = (current_pos - prev_pos) / dt;
+    velocity = 0.8 * prev_vel + 0.2 * velocity;
+
+    // Acceleration
+    cv::Vec3d acceleration = (velocity - prev_vel) / dt;
+
+    // Angular velocity
+    cv::Vec3d angular_velocity = (current_rpy - prev_rpy) / dt;
+
+    // ===== FFT =====
+    double freq = 0.0;
+
+    z_buffer.push_back(z);
+
+    if (z_buffer.size() > windowSize)
+        z_buffer.erase(z_buffer.begin());
+
+    if (z_buffer.size() == windowSize) {
+
+        cv::Mat signal(z_buffer);
+        signal.convertTo(signal, CV_32F);
+
+        cv::Mat complexI;
+        cv::dft(signal, complexI, cv::DFT_COMPLEX_OUTPUT);
+
+        double maxVal = 0;
+        int peakIndex = 0;
+
+        for (int i = 1; i < complexI.rows / 2; i++) {
+            float real = complexI.at<cv::Vec2f>(i)[0];
+            float imag = complexI.at<cv::Vec2f>(i)[1];
+            float mag = sqrt(real*real + imag*imag);
+
+            if (mag > maxVal) {
+                maxVal = mag;
+                peakIndex = i;
             }
-
-            double dt = current_time - prev_time;
-            if (dt <= 0) dt = 1e-6;
-
-            // Velocity
-            cv::Vec3d velocity = (current_pos - prev_pos) / dt;
-            velocity = 0.8 * prev_vel + 0.2 * velocity;
-
-            // Acceleration
-            cv::Vec3d acceleration = (velocity - prev_vel) / dt;
-
-            // Angular velocity
-            cv::Vec3d angular_velocity = (current_rpy - prev_rpy) / dt;
-
-            // ===== FFT =====
-            double freq = 0.0;
-
-            z_buffer.push_back(z);
-
-            if (z_buffer.size() > windowSize)
-                z_buffer.erase(z_buffer.begin());
-
-            if (z_buffer.size() == windowSize) {
-
-                cv::Mat signal(z_buffer);
-                signal.convertTo(signal, CV_32F);
-
-                cv::Mat complexI;
-                cv::dft(signal, complexI, cv::DFT_COMPLEX_OUTPUT);
-
-                double maxVal = 0;
-                int peakIndex = 0;
-
-                for (int i = 1; i < complexI.rows / 2; i++) {
-                    float real = complexI.at<cv::Vec2f>(i)[0];
-                    float imag = complexI.at<cv::Vec2f>(i)[1];
-                    float mag = sqrt(real*real + imag*imag);
-
-                    if (mag > maxVal) {
-                        maxVal = mag;
-                        peakIndex = i;
-                    }
-                }
-
-                freq = peakIndex / (dt * windowSize);
-                std::cout << "Frequency: " << freq << " Hz\n";
-            }
-
-            // DISPLAY
-            cv::putText(frame, "X:" + std::to_string(x).substr(0,5) +
-                               " Y:" + std::to_string(y).substr(0,5) +
-                               " Z:" + std::to_string(z).substr(0,5),
-                        cv::Point(20,50), cv::FONT_HERSHEY_SIMPLEX, 0.6,
-                        cv::Scalar(0,255,255),2);
-
-            cv::putText(frame, "R:" + std::to_string(roll).substr(0,5) +
-                               " P:" + std::to_string(pitch).substr(0,5) +
-                               " Y:" + std::to_string(yaw).substr(0,5),
-                        cv::Point(20,80), cv::FONT_HERSHEY_SIMPLEX, 0.6,
-                        cv::Scalar(255,0,0),2);
-
-            cv::putText(frame, "V:" + std::to_string(velocity[0]).substr(0,5) + "," +
-                               std::to_string(velocity[1]).substr(0,5) + "," +
-                               std::to_string(velocity[2]).substr(0,5),
-                        cv::Point(20,110), cv::FONT_HERSHEY_SIMPLEX, 0.6,
-                        cv::Scalar(0,255,0),2);
-
-            cv::putText(frame, "A:" + std::to_string(acceleration[0]).substr(0,5) + "," +
-                               std::to_string(acceleration[1]).substr(0,5) + "," +
-                               std::to_string(acceleration[2]).substr(0,5),
-                        cv::Point(20,140), cv::FONT_HERSHEY_SIMPLEX, 0.6,
-                        cv::Scalar(0,165,255),2);
-
-            cv::putText(frame, "Freq: " + std::to_string(freq).substr(0,5) + " Hz",
-                        cv::Point(20,170), cv::FONT_HERSHEY_SIMPLEX, 0.6,
-                        cv::Scalar(255,255,0),2);
-
-            // SAVE
-            file << current_time << ","
-                 << x << "," << y << "," << z << ","
-                 << roll << "," << pitch << "," << yaw << ","
-                 << velocity[0] << "," << velocity[1] << "," << velocity[2] << ","
-                 << acceleration[0] << "," << acceleration[1] << "," << acceleration[2] << ","
-                 << angular_velocity[0] << "," << angular_velocity[1] << "," << angular_velocity[2] << ","
-                 << freq << "\n";
-
-            file.flush();
-
-            // UPDATE
-            prev_pos = current_pos;
-            prev_vel = velocity;
-            prev_rpy = current_rpy;
-            prev_time = current_time;
         }
 
-        cv::imshow("6DOF Tracking", frame);
+        freq = peakIndex / (dt * windowSize);
+    }
+
+    // DISPLAY
+    cv::putText(frame, "X:" + std::to_string(x).substr(0,5) +
+                       " Y:" + std::to_string(y).substr(0,5) +
+                       " Z:" + std::to_string(z).substr(0,5),
+                cv::Point(20,50), cv::FONT_HERSHEY_SIMPLEX, 0.6,
+                cv::Scalar(0,255,255),2);
+
+    cv::putText(frame, "R:" + std::to_string(roll).substr(0,5) +
+                       " P:" + std::to_string(pitch).substr(0,5) +
+                       " Y:" + std::to_string(yaw).substr(0,5),
+                cv::Point(20,80), cv::FONT_HERSHEY_SIMPLEX, 0.6,
+                cv::Scalar(255,0,0),2);
+
+    cv::putText(frame, "V:" + std::to_string(velocity[0]).substr(0,5) + "," +
+                       std::to_string(velocity[1]).substr(0,5) + "," +
+                       std::to_string(velocity[2]).substr(0,5),
+                cv::Point(20,110), cv::FONT_HERSHEY_SIMPLEX, 0.6,
+                cv::Scalar(0,255,0),2);
+
+    cv::putText(frame, "A:" + std::to_string(acceleration[0]).substr(0,5) + "," +
+                       std::to_string(acceleration[1]).substr(0,5) + "," +
+                       std::to_string(acceleration[2]).substr(0,5),
+                cv::Point(20,140), cv::FONT_HERSHEY_SIMPLEX, 0.6,
+                cv::Scalar(0,165,255),2);
+
+    cv::putText(frame, "Freq: " + std::to_string(freq).substr(0,5) + " Hz",
+                cv::Point(20,170), cv::FONT_HERSHEY_SIMPLEX, 0.6,
+                cv::Scalar(255,255,0),2);
+
+    // UPDATE
+    prev_pos = current_pos;
+    prev_vel = velocity;
+    prev_rpy = current_rpy;
+    prev_time = current_time;
+}
+
+        // SHOW BOTH CAMERAS
+        cv::imshow("6DOF Tracking (Cam1)", frame);
+        cv::imshow("Mobile Camera (Cam2)", frame2);
+
         if (cv::waitKey(1) == 27) break;
     }
 

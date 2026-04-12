@@ -142,10 +142,24 @@ CMakeFiles/local_test.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/local_test.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/main.cpp -o CMakeFiles/local_test.dir/src/main.cpp.s
 
+CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o: CMakeFiles/local_test.dir/flags.make
+CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp
+CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o -MF CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o.d -o CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp
+
+CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp > CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.i
+
+CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp -o CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.s
+
 CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameReceiver.cpp
 CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o -MF CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o.d -o CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameReceiver.cpp
 
 CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.s: cmake_force
 CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameSender.cpp
 CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o -MF CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o.d -o CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameSender.cpp
 
 CMakeFiles/local_test.dir/src/network/FrameSender.cpp.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/local_test.dir/src/network/FrameSender.cpp.s: cmake_force
 CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/FFTAnalyzer.cpp
 CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o -MF CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o.d -o CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/FFTAnalyzer.cpp
 
 CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.s: cmake_force
 CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/MotionAnalyzer.cpp
 CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o -MF CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o.d -o CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/MotionAnalyzer.cpp
 
 CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.i: cmake_force
@@ -201,7 +215,7 @@ CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.s: cmake_force
 CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/CSVWriter.cpp
 CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o -MF CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o.d -o CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/CSVWriter.cpp
 
 CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.i: cmake_force
@@ -215,7 +229,7 @@ CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.s: cmake_force
 CMakeFiles/local_test.dir/src/utils/Logger.cpp.o: CMakeFiles/local_test.dir/flags.make
 CMakeFiles/local_test.dir/src/utils/Logger.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/Logger.cpp
 CMakeFiles/local_test.dir/src/utils/Logger.cpp.o: CMakeFiles/local_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/local_test.dir/src/utils/Logger.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/local_test.dir/src/utils/Logger.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/local_test.dir/src/utils/Logger.cpp.o -MF CMakeFiles/local_test.dir/src/utils/Logger.cpp.o.d -o CMakeFiles/local_test.dir/src/utils/Logger.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/Logger.cpp
 
 CMakeFiles/local_test.dir/src/utils/Logger.cpp.i: cmake_force
@@ -233,6 +247,7 @@ local_test_OBJECTS = \
 "CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o" \
 "CMakeFiles/local_test.dir/src/camera/Camera.cpp.o" \
 "CMakeFiles/local_test.dir/src/main.cpp.o" \
+"CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o" \
 "CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o" \
 "CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o" \
 "CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o" \
@@ -248,6 +263,7 @@ local_test: CMakeFiles/local_test.dir/src/aruco/ArucoDetector.cpp.o
 local_test: CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o
 local_test: CMakeFiles/local_test.dir/src/camera/Camera.cpp.o
 local_test: CMakeFiles/local_test.dir/src/main.cpp.o
+local_test: CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o
 local_test: CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o
 local_test: CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o
 local_test: CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o
@@ -312,7 +328,7 @@ local_test: /opt/homebrew/lib/libopencv_photo.4.12.0.dylib
 local_test: /opt/homebrew/lib/libopencv_imgproc.4.12.0.dylib
 local_test: /opt/homebrew/lib/libopencv_core.4.12.0.dylib
 local_test: CMakeFiles/local_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable local_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable local_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/local_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -923,4 +923,5 @@ CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o: \
   /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/video/tracking.hpp \
   /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/video/background_segm.hpp \
   /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco.hpp \
-  /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco/aruco_calib.hpp
+  /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco/aruco_calib.hpp \
+  /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco/charuco.hpp

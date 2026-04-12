@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.o.d"
   "CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.o"
   "CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.o.d"
+  "CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o"
+  "CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o.d"
   "CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o"
   "CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o.d"
   "CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o"

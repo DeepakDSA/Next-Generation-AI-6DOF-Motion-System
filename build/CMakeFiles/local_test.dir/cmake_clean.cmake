@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/local_test.dir/src/camera/Camera.cpp.o.d"
   "CMakeFiles/local_test.dir/src/main.cpp.o"
   "CMakeFiles/local_test.dir/src/main.cpp.o.d"
+  "CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o"
+  "CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o.d"
   "CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o"
   "CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o.d"
   "CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o"

@@ -13,6 +13,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/aruco/PoseEstimator.cpp" "CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o.d"
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/camera/Camera.cpp" "CMakeFiles/local_test.dir/src/camera/Camera.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/camera/Camera.cpp.o.d"
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/main.cpp" "CMakeFiles/local_test.dir/src/main.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/main.cpp.o.d"
+  "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp" "CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o.d"
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameReceiver.cpp" "CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o.d"
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameSender.cpp" "CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o.d"
   "/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/FFTAnalyzer.cpp" "CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o" "gcc" "CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o.d"

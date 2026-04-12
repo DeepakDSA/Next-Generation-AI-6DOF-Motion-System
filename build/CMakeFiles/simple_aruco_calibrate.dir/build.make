@@ -142,10 +142,24 @@ CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/main.cpp -o CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.s
 
+CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
+CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp
+CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp
+
+CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp > CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.i
+
+CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/mirror/MirrorCamera.cpp -o CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.s
+
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameReceiver.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameReceiver.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.s: cmake_for
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameSender.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/network/FrameSender.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.s: cmake_force
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/FFTAnalyzer.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/FFTAnalyzer.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.s: cmake_fo
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/MotionAnalyzer.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/processing/MotionAnalyzer.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.i: cmake_force
@@ -201,7 +215,7 @@ CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.s: cmake
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/CSVWriter.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/CSVWriter.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.i: cmake_force
@@ -215,7 +229,7 @@ CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.s: cmake_force
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/flags.make
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o: /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/Logger.cpp
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o: CMakeFiles/simple_aruco_calibrate.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o -MF CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o.d -o CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o -c /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/src/utils/Logger.cpp
 
 CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.i: cmake_force
@@ -233,6 +247,7 @@ simple_aruco_calibrate_OBJECTS = \
 "CMakeFiles/simple_aruco_calibrate.dir/src/aruco/PoseEstimator.cpp.o" \
 "CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.o" \
 "CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.o" \
+"CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o" \
 "CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o" \
 "CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o" \
 "CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o" \
@@ -248,6 +263,7 @@ simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/aruco/ArucoDet
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/aruco/PoseEstimator.cpp.o
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.o
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.o
+simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o
@@ -312,7 +328,7 @@ simple_aruco_calibrate: /opt/homebrew/lib/libopencv_photo.4.12.0.dylib
 simple_aruco_calibrate: /opt/homebrew/lib/libopencv_imgproc.4.12.0.dylib
 simple_aruco_calibrate: /opt/homebrew/lib/libopencv_core.4.12.0.dylib
 simple_aruco_calibrate: CMakeFiles/simple_aruco_calibrate.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable simple_aruco_calibrate"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable simple_aruco_calibrate"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/simple_aruco_calibrate.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

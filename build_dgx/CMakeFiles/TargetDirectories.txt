@@ -1,0 +1,8 @@
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/local_test.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/simple_aruco_calibrate.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/charuco_mirror_virtual_stereo.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/mirror_stereo_triangulation.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/dgx_client.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/dgx_server.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/edit_cache.dir
+/Users/deepak/Downloads/Deepak_DSA/ExtendedWork/ExtendedWork/6DOF_Motion_System/build_dgx/CMakeFiles/rebuild_cache.dir

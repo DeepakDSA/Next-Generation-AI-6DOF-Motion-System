@@ -924,6 +924,7 @@ CMakeFiles/local_test.dir/apps/local_test.cpp.o: \
   /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/include/aruco/ArucoDetector.hpp \
   /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco.hpp \
   /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco/aruco_calib.hpp \
+  /opt/homebrew/Cellar/opencv/4.12.0_19/include/opencv4/opencv2/aruco/charuco.hpp \
   /Users/deepak/Downloads/Deepak_DSA/ExtendedWork/6DOF_Motion_System/include/aruco/PoseEstimator.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/fstream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/path.h \

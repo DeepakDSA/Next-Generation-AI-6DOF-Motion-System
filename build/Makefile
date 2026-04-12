@@ -142,6 +142,93 @@ simple_aruco_calibrate/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/build
 .PHONY : simple_aruco_calibrate/fast
 
+#=============================================================================
+# Target rules for targets named charuco_mirror_virtual_stereo
+
+# Build rule for target.
+charuco_mirror_virtual_stereo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 charuco_mirror_virtual_stereo
+.PHONY : charuco_mirror_virtual_stereo
+
+# fast build rule for target.
+charuco_mirror_virtual_stereo/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/build
+.PHONY : charuco_mirror_virtual_stereo/fast
+
+#=============================================================================
+# Target rules for targets named mirror_stereo_triangulation
+
+# Build rule for target.
+mirror_stereo_triangulation: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mirror_stereo_triangulation
+.PHONY : mirror_stereo_triangulation
+
+# fast build rule for target.
+mirror_stereo_triangulation/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/build
+.PHONY : mirror_stereo_triangulation/fast
+
+#=============================================================================
+# Target rules for targets named dgx_client
+
+# Build rule for target.
+dgx_client: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 dgx_client
+.PHONY : dgx_client
+
+# fast build rule for target.
+dgx_client/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dgx_client.dir/build.make CMakeFiles/dgx_client.dir/build
+.PHONY : dgx_client/fast
+
+apps/charuco_mirror_virtual_stereo.o: apps/charuco_mirror_virtual_stereo.cpp.o
+.PHONY : apps/charuco_mirror_virtual_stereo.o
+
+# target to build an object file
+apps/charuco_mirror_virtual_stereo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/apps/charuco_mirror_virtual_stereo.cpp.o
+.PHONY : apps/charuco_mirror_virtual_stereo.cpp.o
+
+apps/charuco_mirror_virtual_stereo.i: apps/charuco_mirror_virtual_stereo.cpp.i
+.PHONY : apps/charuco_mirror_virtual_stereo.i
+
+# target to preprocess a source file
+apps/charuco_mirror_virtual_stereo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/apps/charuco_mirror_virtual_stereo.cpp.i
+.PHONY : apps/charuco_mirror_virtual_stereo.cpp.i
+
+apps/charuco_mirror_virtual_stereo.s: apps/charuco_mirror_virtual_stereo.cpp.s
+.PHONY : apps/charuco_mirror_virtual_stereo.s
+
+# target to generate assembly for a file
+apps/charuco_mirror_virtual_stereo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/apps/charuco_mirror_virtual_stereo.cpp.s
+.PHONY : apps/charuco_mirror_virtual_stereo.cpp.s
+
+apps/dgx_client.o: apps/dgx_client.cpp.o
+.PHONY : apps/dgx_client.o
+
+# target to build an object file
+apps/dgx_client.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dgx_client.dir/build.make CMakeFiles/dgx_client.dir/apps/dgx_client.cpp.o
+.PHONY : apps/dgx_client.cpp.o
+
+apps/dgx_client.i: apps/dgx_client.cpp.i
+.PHONY : apps/dgx_client.i
+
+# target to preprocess a source file
+apps/dgx_client.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dgx_client.dir/build.make CMakeFiles/dgx_client.dir/apps/dgx_client.cpp.i
+.PHONY : apps/dgx_client.cpp.i
+
+apps/dgx_client.s: apps/dgx_client.cpp.s
+.PHONY : apps/dgx_client.s
+
+# target to generate assembly for a file
+apps/dgx_client.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dgx_client.dir/build.make CMakeFiles/dgx_client.dir/apps/dgx_client.cpp.s
+.PHONY : apps/dgx_client.cpp.s
+
 apps/local_test.o: apps/local_test.cpp.o
 .PHONY : apps/local_test.o
 
@@ -165,6 +252,30 @@ apps/local_test.s: apps/local_test.cpp.s
 apps/local_test.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/apps/local_test.cpp.s
 .PHONY : apps/local_test.cpp.s
+
+apps/mirror_stereo_triangulation.o: apps/mirror_stereo_triangulation.cpp.o
+.PHONY : apps/mirror_stereo_triangulation.o
+
+# target to build an object file
+apps/mirror_stereo_triangulation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/apps/mirror_stereo_triangulation.cpp.o
+.PHONY : apps/mirror_stereo_triangulation.cpp.o
+
+apps/mirror_stereo_triangulation.i: apps/mirror_stereo_triangulation.cpp.i
+.PHONY : apps/mirror_stereo_triangulation.i
+
+# target to preprocess a source file
+apps/mirror_stereo_triangulation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/apps/mirror_stereo_triangulation.cpp.i
+.PHONY : apps/mirror_stereo_triangulation.cpp.i
+
+apps/mirror_stereo_triangulation.s: apps/mirror_stereo_triangulation.cpp.s
+.PHONY : apps/mirror_stereo_triangulation.s
+
+# target to generate assembly for a file
+apps/mirror_stereo_triangulation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/apps/mirror_stereo_triangulation.cpp.s
+.PHONY : apps/mirror_stereo_triangulation.cpp.s
 
 apps/simple_aruco_calibrate.o: apps/simple_aruco_calibrate.cpp.o
 .PHONY : apps/simple_aruco_calibrate.o
@@ -197,6 +308,8 @@ src/aruco/ArucoDetector.o: src/aruco/ArucoDetector.cpp.o
 src/aruco/ArucoDetector.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/ArucoDetector.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/ArucoDetector.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/ArucoDetector.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/ArucoDetector.cpp.o
 .PHONY : src/aruco/ArucoDetector.cpp.o
 
 src/aruco/ArucoDetector.i: src/aruco/ArucoDetector.cpp.i
@@ -206,6 +319,8 @@ src/aruco/ArucoDetector.i: src/aruco/ArucoDetector.cpp.i
 src/aruco/ArucoDetector.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/ArucoDetector.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/ArucoDetector.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/ArucoDetector.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/ArucoDetector.cpp.i
 .PHONY : src/aruco/ArucoDetector.cpp.i
 
 src/aruco/ArucoDetector.s: src/aruco/ArucoDetector.cpp.s
@@ -215,6 +330,8 @@ src/aruco/ArucoDetector.s: src/aruco/ArucoDetector.cpp.s
 src/aruco/ArucoDetector.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/ArucoDetector.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/ArucoDetector.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/ArucoDetector.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/ArucoDetector.cpp.s
 .PHONY : src/aruco/ArucoDetector.cpp.s
 
 src/aruco/PoseEstimator.o: src/aruco/PoseEstimator.cpp.o
@@ -224,6 +341,8 @@ src/aruco/PoseEstimator.o: src/aruco/PoseEstimator.cpp.o
 src/aruco/PoseEstimator.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/PoseEstimator.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/PoseEstimator.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/PoseEstimator.cpp.o
 .PHONY : src/aruco/PoseEstimator.cpp.o
 
 src/aruco/PoseEstimator.i: src/aruco/PoseEstimator.cpp.i
@@ -233,6 +352,8 @@ src/aruco/PoseEstimator.i: src/aruco/PoseEstimator.cpp.i
 src/aruco/PoseEstimator.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/PoseEstimator.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/PoseEstimator.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/PoseEstimator.cpp.i
 .PHONY : src/aruco/PoseEstimator.cpp.i
 
 src/aruco/PoseEstimator.s: src/aruco/PoseEstimator.cpp.s
@@ -242,6 +363,8 @@ src/aruco/PoseEstimator.s: src/aruco/PoseEstimator.cpp.s
 src/aruco/PoseEstimator.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/aruco/PoseEstimator.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/aruco/PoseEstimator.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/aruco/PoseEstimator.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/aruco/PoseEstimator.cpp.s
 .PHONY : src/aruco/PoseEstimator.cpp.s
 
 src/camera/Camera.o: src/camera/Camera.cpp.o
@@ -251,6 +374,8 @@ src/camera/Camera.o: src/camera/Camera.cpp.o
 src/camera/Camera.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/camera/Camera.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/camera/Camera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/camera/Camera.cpp.o
 .PHONY : src/camera/Camera.cpp.o
 
 src/camera/Camera.i: src/camera/Camera.cpp.i
@@ -260,6 +385,8 @@ src/camera/Camera.i: src/camera/Camera.cpp.i
 src/camera/Camera.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/camera/Camera.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/camera/Camera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/camera/Camera.cpp.i
 .PHONY : src/camera/Camera.cpp.i
 
 src/camera/Camera.s: src/camera/Camera.cpp.s
@@ -269,6 +396,8 @@ src/camera/Camera.s: src/camera/Camera.cpp.s
 src/camera/Camera.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/camera/Camera.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/camera/Camera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/camera/Camera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/camera/Camera.cpp.s
 .PHONY : src/camera/Camera.cpp.s
 
 src/main.o: src/main.cpp.o
@@ -278,6 +407,8 @@ src/main.o: src/main.cpp.o
 src/main.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/main.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -287,6 +418,8 @@ src/main.i: src/main.cpp.i
 src/main.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/main.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -296,7 +429,42 @@ src/main.s: src/main.cpp.s
 src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/main.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
+
+src/mirror/MirrorCamera.o: src/mirror/MirrorCamera.cpp.o
+.PHONY : src/mirror/MirrorCamera.o
+
+# target to build an object file
+src/mirror/MirrorCamera.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/mirror/MirrorCamera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/mirror/MirrorCamera.cpp.o
+.PHONY : src/mirror/MirrorCamera.cpp.o
+
+src/mirror/MirrorCamera.i: src/mirror/MirrorCamera.cpp.i
+.PHONY : src/mirror/MirrorCamera.i
+
+# target to preprocess a source file
+src/mirror/MirrorCamera.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/mirror/MirrorCamera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/mirror/MirrorCamera.cpp.i
+.PHONY : src/mirror/MirrorCamera.cpp.i
+
+src/mirror/MirrorCamera.s: src/mirror/MirrorCamera.cpp.s
+.PHONY : src/mirror/MirrorCamera.s
+
+# target to generate assembly for a file
+src/mirror/MirrorCamera.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/mirror/MirrorCamera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/mirror/MirrorCamera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/mirror/MirrorCamera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/mirror/MirrorCamera.cpp.s
+.PHONY : src/mirror/MirrorCamera.cpp.s
 
 src/network/FrameReceiver.o: src/network/FrameReceiver.cpp.o
 .PHONY : src/network/FrameReceiver.o
@@ -305,6 +473,8 @@ src/network/FrameReceiver.o: src/network/FrameReceiver.cpp.o
 src/network/FrameReceiver.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameReceiver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameReceiver.cpp.o
 .PHONY : src/network/FrameReceiver.cpp.o
 
 src/network/FrameReceiver.i: src/network/FrameReceiver.cpp.i
@@ -314,6 +484,8 @@ src/network/FrameReceiver.i: src/network/FrameReceiver.cpp.i
 src/network/FrameReceiver.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameReceiver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameReceiver.cpp.i
 .PHONY : src/network/FrameReceiver.cpp.i
 
 src/network/FrameReceiver.s: src/network/FrameReceiver.cpp.s
@@ -323,6 +495,8 @@ src/network/FrameReceiver.s: src/network/FrameReceiver.cpp.s
 src/network/FrameReceiver.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameReceiver.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameReceiver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameReceiver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameReceiver.cpp.s
 .PHONY : src/network/FrameReceiver.cpp.s
 
 src/network/FrameSender.o: src/network/FrameSender.cpp.o
@@ -332,6 +506,8 @@ src/network/FrameSender.o: src/network/FrameSender.cpp.o
 src/network/FrameSender.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameSender.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameSender.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameSender.cpp.o
 .PHONY : src/network/FrameSender.cpp.o
 
 src/network/FrameSender.i: src/network/FrameSender.cpp.i
@@ -341,6 +517,8 @@ src/network/FrameSender.i: src/network/FrameSender.cpp.i
 src/network/FrameSender.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameSender.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameSender.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameSender.cpp.i
 .PHONY : src/network/FrameSender.cpp.i
 
 src/network/FrameSender.s: src/network/FrameSender.cpp.s
@@ -350,6 +528,8 @@ src/network/FrameSender.s: src/network/FrameSender.cpp.s
 src/network/FrameSender.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/network/FrameSender.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/network/FrameSender.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/network/FrameSender.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/network/FrameSender.cpp.s
 .PHONY : src/network/FrameSender.cpp.s
 
 src/processing/FFTAnalyzer.o: src/processing/FFTAnalyzer.cpp.o
@@ -359,6 +539,8 @@ src/processing/FFTAnalyzer.o: src/processing/FFTAnalyzer.cpp.o
 src/processing/FFTAnalyzer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/FFTAnalyzer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/FFTAnalyzer.cpp.o
 .PHONY : src/processing/FFTAnalyzer.cpp.o
 
 src/processing/FFTAnalyzer.i: src/processing/FFTAnalyzer.cpp.i
@@ -368,6 +550,8 @@ src/processing/FFTAnalyzer.i: src/processing/FFTAnalyzer.cpp.i
 src/processing/FFTAnalyzer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/FFTAnalyzer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/FFTAnalyzer.cpp.i
 .PHONY : src/processing/FFTAnalyzer.cpp.i
 
 src/processing/FFTAnalyzer.s: src/processing/FFTAnalyzer.cpp.s
@@ -377,6 +561,8 @@ src/processing/FFTAnalyzer.s: src/processing/FFTAnalyzer.cpp.s
 src/processing/FFTAnalyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/FFTAnalyzer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/FFTAnalyzer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/FFTAnalyzer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/FFTAnalyzer.cpp.s
 .PHONY : src/processing/FFTAnalyzer.cpp.s
 
 src/processing/MotionAnalyzer.o: src/processing/MotionAnalyzer.cpp.o
@@ -386,6 +572,8 @@ src/processing/MotionAnalyzer.o: src/processing/MotionAnalyzer.cpp.o
 src/processing/MotionAnalyzer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/MotionAnalyzer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/MotionAnalyzer.cpp.o
 .PHONY : src/processing/MotionAnalyzer.cpp.o
 
 src/processing/MotionAnalyzer.i: src/processing/MotionAnalyzer.cpp.i
@@ -395,6 +583,8 @@ src/processing/MotionAnalyzer.i: src/processing/MotionAnalyzer.cpp.i
 src/processing/MotionAnalyzer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/MotionAnalyzer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/MotionAnalyzer.cpp.i
 .PHONY : src/processing/MotionAnalyzer.cpp.i
 
 src/processing/MotionAnalyzer.s: src/processing/MotionAnalyzer.cpp.s
@@ -404,6 +594,8 @@ src/processing/MotionAnalyzer.s: src/processing/MotionAnalyzer.cpp.s
 src/processing/MotionAnalyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/processing/MotionAnalyzer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/processing/MotionAnalyzer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/processing/MotionAnalyzer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/processing/MotionAnalyzer.cpp.s
 .PHONY : src/processing/MotionAnalyzer.cpp.s
 
 src/utils/CSVWriter.o: src/utils/CSVWriter.cpp.o
@@ -413,6 +605,8 @@ src/utils/CSVWriter.o: src/utils/CSVWriter.cpp.o
 src/utils/CSVWriter.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/CSVWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/CSVWriter.cpp.o
 .PHONY : src/utils/CSVWriter.cpp.o
 
 src/utils/CSVWriter.i: src/utils/CSVWriter.cpp.i
@@ -422,6 +616,8 @@ src/utils/CSVWriter.i: src/utils/CSVWriter.cpp.i
 src/utils/CSVWriter.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/CSVWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/CSVWriter.cpp.i
 .PHONY : src/utils/CSVWriter.cpp.i
 
 src/utils/CSVWriter.s: src/utils/CSVWriter.cpp.s
@@ -431,6 +627,8 @@ src/utils/CSVWriter.s: src/utils/CSVWriter.cpp.s
 src/utils/CSVWriter.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/CSVWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/CSVWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/CSVWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/CSVWriter.cpp.s
 .PHONY : src/utils/CSVWriter.cpp.s
 
 src/utils/Logger.o: src/utils/Logger.cpp.o
@@ -440,6 +638,8 @@ src/utils/Logger.o: src/utils/Logger.cpp.o
 src/utils/Logger.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/Logger.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/Logger.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/Logger.cpp.o
 .PHONY : src/utils/Logger.cpp.o
 
 src/utils/Logger.i: src/utils/Logger.cpp.i
@@ -449,6 +649,8 @@ src/utils/Logger.i: src/utils/Logger.cpp.i
 src/utils/Logger.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/Logger.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/Logger.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/Logger.cpp.i
 .PHONY : src/utils/Logger.cpp.i
 
 src/utils/Logger.s: src/utils/Logger.cpp.s
@@ -458,6 +660,8 @@ src/utils/Logger.s: src/utils/Logger.cpp.s
 src/utils/Logger.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/local_test.dir/build.make CMakeFiles/local_test.dir/src/utils/Logger.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_aruco_calibrate.dir/build.make CMakeFiles/simple_aruco_calibrate.dir/src/utils/Logger.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/charuco_mirror_virtual_stereo.dir/build.make CMakeFiles/charuco_mirror_virtual_stereo.dir/src/utils/Logger.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mirror_stereo_triangulation.dir/build.make CMakeFiles/mirror_stereo_triangulation.dir/src/utils/Logger.cpp.s
 .PHONY : src/utils/Logger.cpp.s
 
 # Help Target
@@ -468,11 +672,23 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... charuco_mirror_virtual_stereo"
+	@echo "... dgx_client"
 	@echo "... local_test"
+	@echo "... mirror_stereo_triangulation"
 	@echo "... simple_aruco_calibrate"
+	@echo "... apps/charuco_mirror_virtual_stereo.o"
+	@echo "... apps/charuco_mirror_virtual_stereo.i"
+	@echo "... apps/charuco_mirror_virtual_stereo.s"
+	@echo "... apps/dgx_client.o"
+	@echo "... apps/dgx_client.i"
+	@echo "... apps/dgx_client.s"
 	@echo "... apps/local_test.o"
 	@echo "... apps/local_test.i"
 	@echo "... apps/local_test.s"
+	@echo "... apps/mirror_stereo_triangulation.o"
+	@echo "... apps/mirror_stereo_triangulation.i"
+	@echo "... apps/mirror_stereo_triangulation.s"
 	@echo "... apps/simple_aruco_calibrate.o"
 	@echo "... apps/simple_aruco_calibrate.i"
 	@echo "... apps/simple_aruco_calibrate.s"
@@ -488,6 +704,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/mirror/MirrorCamera.o"
+	@echo "... src/mirror/MirrorCamera.i"
+	@echo "... src/mirror/MirrorCamera.s"
 	@echo "... src/network/FrameReceiver.o"
 	@echo "... src/network/FrameReceiver.i"
 	@echo "... src/network/FrameReceiver.s"
